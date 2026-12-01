@@ -22,7 +22,7 @@ To write a program to implement the SVM For Spam Mail Detection.
 Program to implement the SVM For Spam Mail Detection..
 Developed by: YESHWANTH S
 RegisterNumber:  212225060310
-*/import pandas as pd
+import pandas as pd
 import chardet
 import matplotlib.pyplot as plt
 import seaborn as sns
