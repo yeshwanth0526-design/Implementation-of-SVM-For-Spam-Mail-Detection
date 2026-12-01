@@ -19,9 +19,11 @@ To write a program to implement the SVM For Spam Mail Detection.
 
 ## Program:
 /*
+
 Program to implement the SVM For Spam Mail Detection..
 Developed by: YESHWANTH S
 RegisterNumber:  212225060310
+
 import pandas as pd
 import chardet
 import matplotlib.pyplot as plt
@@ -110,6 +112,7 @@ prediction = svc.predict(new_message_vector)
 
 print("\nNEW MESSAGE PREDICTION:")
 print(prediction)
+*\
 
 ## Output:
 <img width="1917" height="715" alt="Screenshot 2026-12-01 085115" src="https://github.com/user-attachments/assets/fcb04482-4fa9-4d19-9cac-3c53c38de44d" />
